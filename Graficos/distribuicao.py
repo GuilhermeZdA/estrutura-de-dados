@@ -25,7 +25,6 @@ for algoritmo in algoritmos:
 
 plt.figure(figsize=(10, 6))
 
-# Guarde o retorno do boxplot na variável 'box'
 box = plt.boxplot(
     tempos,
     tick_labels=algoritmos,
